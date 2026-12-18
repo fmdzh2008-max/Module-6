@@ -26,7 +26,11 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
+<img width="612" height="695" alt="image" src="https://github.com/user-attachments/assets/5dc571a9-f264-4895-a1cb-679448912b56" />
 
 ## Output
+<img width="327" height="133" alt="image" src="https://github.com/user-attachments/assets/f12ee0f2-4e6c-4cfa-8c5f-1853568a4140" />
 
 ## Result
+Thus a **generic function** that can accept any object and determine its **type** (Fruit or Vegetable) and **color**, using polymorphism.
+was executed successfully
