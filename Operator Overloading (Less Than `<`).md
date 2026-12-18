@@ -25,7 +25,10 @@ To write a Python program that demonstrates **operator overloading** by overload
 ---
 
 ## 💻 Program
+<img width="745" height="477" alt="image" src="https://github.com/user-attachments/assets/59a8f142-7d44-4e80-805b-b054b9a213d7" />
 
 ## Output
+<img width="336" height="50" alt="image" src="https://github.com/user-attachments/assets/c4c03a71-8faf-4c02-9252-5a02a802c803" />
 
 ## Result
+Thus  a Python program that demonstrates **operator overloading** by overloading the **less than (`<`)** operator was executed successfully
